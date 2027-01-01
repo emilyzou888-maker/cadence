@@ -1,2 +1,18 @@
-# Wellspent
-Free personal goal tracker. Create a public GitHub repository, upload the files in this folder to its root, then Settings > Pages > Deploy from a branch > main / root. Open the published HTTPS URL in Safari, Share > Add to Home Screen. Each browser/device has its own local data. Export backups in Settings. For a nightly reminder use iPhone Shortcuts > Automation > Time of Day > Daily > Run Immediately > Show Notification; optionally add Open URLs with the hosted address. No background push server is included. The example goals are editable or removable. No account, shared progress or device sync is included.
+# Cadence
+
+A personal lifestyle and habit tracker.
+
+Build consistency, track your goals, and make time for the things you enjoy.
+
+## Features
+- Daily and weekly habits
+- Monthly projects and curricula
+- Annual goals and progress tracking
+- Reading tracker
+- Restaurant wishlist
+- Personal planning and accomplishments
+
+## Getting started
+Open the app at your published GitHub Pages URL.
+
+Your personal data is stored locally in your browser.
